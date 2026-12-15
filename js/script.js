@@ -198,7 +198,7 @@ function renderPortfolio() {
   // Preserve selected static projects when scripts are disabled or fail.
   if (container.dataset.rendered === "true") return;
   let html = "";
-  for (let i = 0; i < projects.length; i++) {
+  for (let i = projects.length - 1; i >= 0; i--) {
     const project = projects[i];
     const title = t(`portfolio.projects.${i}.title`);
     const description = t(`portfolio.projects.${i}.description`);

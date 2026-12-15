@@ -200,20 +200,6 @@ const translations = {
     downloadPdf: { en: "Download Portofolio", id: "Unduh Portofolio" },
     projects: [
       {
-        title: { en: "Paycermat", id: "Paycermat" },
-        description: {
-          en: "A web platform for managing invoices and scheduled debits through BNI and Mandiri autodebit, with manual debit processing for OCBC.",
-          id: "Website untuk mengelola invoice dan jadwal autodebit melalui BNI dan Mandiri, serta pemrosesan debit manual untuk OCBC.",
-        },
-        role: { en: "Backend Developer", id: "Backend Developer" },
-        challenge: {
-          en: "Integrating and coordinating autodebit flows with BNI and Mandiri.",
-          id: "Mengintegrasikan dan mengoordinasikan alur autodebit dengan BNI dan Mandiri.",
-        },
-        tags: ["PHP", "Laravel", "Redis", "MySQL", "Queue Worker"],
-        image: "images/projects/paycermat.png",
-      },
-      {
         title: {
           en: "Car Rental Management System",
           id: "Car Rental Management System",
@@ -898,6 +884,20 @@ const translations = {
         ],
         image: "images/projects/event-restapi.png",
         link: "https://github.com/marifyahya/event-management-rest-api",
+      },
+      {
+        title: { en: "Paycermat", id: "Paycermat" },
+        description: {
+          en: "A web platform for managing invoices and scheduled debits through BNI and Mandiri autodebit, with manual debit processing for OCBC.",
+          id: "Website untuk mengelola invoice dan jadwal autodebit melalui BNI dan Mandiri, serta pemrosesan debit manual untuk OCBC.",
+        },
+        role: { en: "Backend Developer", id: "Backend Developer" },
+        challenge: {
+          en: "Integrating and coordinating autodebit flows with BNI and Mandiri.",
+          id: "Mengintegrasikan dan mengoordinasikan alur autodebit dengan BNI dan Mandiri.",
+        },
+        tags: ["PHP", "Laravel", "Redis", "MySQL", "Queue Worker"],
+        image: "images/projects/paycermat.png",
       },
     ],
   },
