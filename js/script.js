@@ -261,3 +261,16 @@ function closeImageModal() {
     modal.classList.remove("show");
   }
 }
+
+// Visitor Counter Logic
+document.addEventListener("DOMContentLoaded", () => {
+  const visitedAt = localStorage.getItem("portfolio_visited_at");
+  const now = new Date().getTime();
+  const hours24 = 24 * 60 * 60 * 1000;
+
+  if (!visitedAt || now - parseInt(visitedAt) > hours24) {
+    fetch("https://api.counterapi.dev/v2/marifyahya/marifyahya-portofolio/up")
+      .then(() => localStorage.setItem("portfolio_visited_at", now.toString()))
+      .catch((err) => console.error("Error updating visitor counter:", err));
+  }
+});
