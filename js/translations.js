@@ -17,8 +17,8 @@ const translations = {
       id: "Back-End Developer",
     },
     description: {
-      en: "Building scalable and secure backends with 5+ years of experience in microservices and APIs.",
-      id: "Membangun backend yang scalable dan aman dengan 5+ tahun pengalaman dalam microservices dan API.",
+      en: "Building Laravel APIs and business systems for HR, payroll, commerce, and operations.",
+      id: "Membangun API Laravel dan sistem bisnis untuk HR, penggajian, perdagangan, dan operasional.",
     },
     location: { en: "Bandung, Indonesia", id: "Bandung, Indonesia" },
     downloadResume: { en: "Download Resume", id: "Unduh Resume" },
@@ -28,20 +28,20 @@ const translations = {
   about: {
     title: { en: "About Me", id: "Tentang Saya" },
     text: {
-      en: "Back-End Developer with over 5 years of experience in the IT industry, specializing in building scalable systems with Laravel. Proven expertise in developing RESTful APIs within microservices architectures, integrating payment gateways, and automating business processes. Adept at collaborating in Agile environments and bridging the gap between product requirements and technical execution. Currently expanding expertise into Node.js and Golang, and capable of taking on front-end tasks when needed.",
-      id: "Back-End Developer dengan pengalaman lebih dari 5 tahun di industri IT, spesialis dalam membangun sistem yang scalable menggunakan Laravel. Memiliki keahlian teruji dalam pengembangan RESTful API dengan arsitektur microservices, integrasi payment gateway, dan otomasi proses bisnis. Terbiasa bekerja dalam lingkungan Agile serta mampu menjembatani kebutuhan produk dengan eksekusi teknis yang efisien. Saat ini sedang memperluas keahlian ke Node.js dan Golang, serta siap mengerjakan tugas front-end jika dibutuhkan.",
+      en: "Back-End Developer with 5+ years of experience building Laravel services for HR and payroll, healthcare, e-commerce, ERP, and field operations. I design REST APIs, microservices, payment integrations, background jobs, and database workflows, and work across requirements, testing, documentation, and production releases. My work has automated daily sales reporting, supported payroll calculations and employee self-service, and delivered order, finance, inventory, and reporting systems. Project records do not include traffic or latency measurements, so impact is described by delivered capability.",
+      id: "Back-End Developer dengan pengalaman lebih dari 5 tahun membangun layanan Laravel untuk HR dan penggajian, kesehatan, e-commerce, ERP, dan operasional lapangan. Saya merancang REST API, microservices, integrasi pembayaran, background job, serta alur database, dan terlibat dari kebutuhan hingga pengujian, dokumentasi, dan rilis produksi. Pekerjaan saya mengotomatisasi laporan penjualan harian, mendukung perhitungan gaji dan layanan mandiri karyawan, serta menghadirkan sistem order, keuangan, inventaris, dan pelaporan. Data proyek belum mencatat trafik atau latensi, jadi dampak dijelaskan melalui kemampuan yang dikirimkan.",
     },
     seePortfolio: { en: "See My Portfolio", id: "Lihat Portofolio Saya" },
   },
   skills: {
     title: { en: "Skills", id: "Keahlian" },
+    coreTitle: { en: "Core skills", id: "Keahlian utama" },
+    exposureTitle: { en: "Additional exposure", id: "Pernah digunakan" },
     tags: [
       "PHP",
       "Laravel",
-      "Python",
       "JavaScript",
       "Vue.js",
-      "Go",
       "MySQL",
       "PostgreSQL",
       "MongoDB",
@@ -55,7 +55,6 @@ const translations = {
       "Jira",
       "Scrum",
       "PHPUnit",
-      "Git",
     ],
   },
   experience: {

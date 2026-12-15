@@ -5,6 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portfolio | Moh. Arif Yahya</title>
+  <meta name="description" content="Selected backend projects by Moh. Arif Yahya: HR and payroll, commerce, healthcare, business operations, and REST APIs." />
+  <meta property="og:title" content="Portfolio | Moh. Arif Yahya" />
+  <meta property="og:description" content="Backend projects in Laravel, Node.js, APIs, payroll, commerce, and business systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marifyahya.github.io/portfolio.html" />
+  <meta property="og:image" content="https://marifyahya.github.io/images/moh-arif-yahya-profile.jpg" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap"
@@ -53,7 +59,7 @@
             <div class="btn-group" style="margin-top: 1.5rem;">
               <a href="print-portfolio.html" target="_blank" class="btn btn-primary" id="download-pdf-btn"
                 data-i18n="portfolio.downloadPdf">
-                <i class="fa-solid fa-file-pdf"></i> Download PDF
+                Download PDF
               </a>
             </div>
           </div>
@@ -62,7 +68,13 @@
         <!-- PORTFOLIO GRID -->
         <section id="portfolio">
           <div class="container">
-            <div class="portfolio-grid" id="portfolio-grid"></div>
+            <div class="portfolio-grid" id="portfolio-grid">
+              <article class="portfolio-card"><div class="portfolio-card-img"><img src="images/projects/event-restapi.png" alt="Event Management REST API project" loading="lazy"></div><div class="portfolio-card-body"><h2 class="portfolio-card-title">Event Management REST API</h2><p class="portfolio-card-desc">Event API for registrations, ticket payments and limited inventory, QR check-ins, and reports. Handles payment provider webhooks, PDF tickets, and background jobs.</p><p class="portfolio-card-desc"><strong>Role:</strong> Backend Developer</p><p class="portfolio-card-desc"><strong>Architecture:</strong> Client → Express REST API → PostgreSQL; Redis/BullMQ workers → payment webhooks and PDF tickets.</p><p class="portfolio-card-desc"><strong>Impact:</strong> Covers the registration-to-check-in workflow; no throughput or latency figures are published.</p><div class="portfolio-card-tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">BullMQ</span></div><a href="https://github.com/marifyahya/event-management-rest-api" target="_blank" rel="noopener" class="btn btn-outline portfolio-card-link">View source</a></div></article>
+              <article class="portfolio-card"><div class="portfolio-card-img"><img src="images/projects/gajicermat.png" alt="Gajicermat HR and payroll system" loading="lazy"></div><div class="portfolio-card-body"><h2 class="portfolio-card-title">Gajicermat</h2><p class="portfolio-card-desc">HR and payroll system for employee records, attendance, leave requests, and salary disbursement. Payroll rules include tax and BPJS calculations.</p><p class="portfolio-card-desc"><strong>Role:</strong> Backend Developer</p><p class="portfolio-card-desc"><strong>Architecture:</strong> Web/mobile clients → Laravel API → MySQL/Redis; queued and scheduled payroll tasks.</p><p class="portfolio-card-desc"><strong>Impact:</strong> Centralizes HR and payroll workflows; no user or processing-time metrics are published.</p><div class="portfolio-card-tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">Queues</span></div><a href="https://www.gajicermat.com" target="_blank" rel="noopener" class="btn btn-outline portfolio-card-link">View project</a></div></article>
+              <article class="portfolio-card"><div class="portfolio-card-img"><img src="images/projects/mountoya-b2b.png" alt="Mountoya B2B procurement platform" loading="lazy"></div><div class="portfolio-card-body"><h2 class="portfolio-card-title">Mountoya B2B</h2><p class="portfolio-card-desc">Corporate vendor procurement and purchase order management with automated workflows and Midtrans payment integration.</p><p class="portfolio-card-desc"><strong>Role:</strong> Backend Developer</p><p class="portfolio-card-desc"><strong>Architecture:</strong> Web client → Lumen REST API → MySQL and Midtrans payment gateway.</p><p class="portfolio-card-desc"><strong>Impact:</strong> Supports digital procurement and payment workflows; no transaction volume figures are published.</p><div class="portfolio-card-tags"><span class="tag">PHP</span><span class="tag">Lumen</span><span class="tag">MySQL</span><span class="tag">Payment Gateway</span></div></div></article>
+              <article class="portfolio-card"><div class="portfolio-card-img"><img src="images/projects/his.png" alt="Hospital inpatient information system" loading="lazy"></div><div class="portfolio-card-body"><h2 class="portfolio-card-title">Hospital Information System</h2><p class="portfolio-card-desc">Hospital information system with work focused on the inpatient management module and hospital operations.</p><p class="portfolio-card-desc"><strong>Role:</strong> Full-Stack Developer</p><p class="portfolio-card-desc"><strong>Architecture:</strong> Laravel application → PostgreSQL database.</p><p class="portfolio-card-desc"><strong>Impact:</strong> Digitizes inpatient workflows; no operational metrics are published.</p><div class="portfolio-card-tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">PostgreSQL</span></div></div></article>
+              <p class="portfolio-intro">More projects and images require JavaScript. This page still includes selected projects and their role, stack, architecture, and available links without it.</p>
+            </div>
           </div>
         </section>
 
@@ -73,11 +85,6 @@
         </div>
 
         <footer>
-          <div style="margin-bottom: 10px;">
-            <a href="https://counterapi.dev">
-              <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.counterapi.dev%2Fv2%2Fmarifyahya%2Fmarifyahya-portofolio&query=%24.data.up_count&label=VISITORS&color=238636&labelColor=0d1117&style=flat-square" alt="Visitors" />
-            </a>
-          </div>
           © 2026 Moh. Arif Yahya
         </footer>
 
@@ -87,8 +94,8 @@
     </div>
   </div>
 
-  <script src="js/translations.js?v=11"></script>
-  <script src="js/script.js?v=11"></script>
+  <script src="js/translations.js?v=12"></script>
+  <script src="js/script.js?v=12"></script>
 </body>
 
 </html>

@@ -51,6 +51,8 @@ function renderExperience() {
   if (!container || !translations.experience) return;
 
   const jobs = translations.experience.jobs;
+  // Preserve the HTML-rendered experience as the no-JavaScript fallback.
+  if (container.dataset.rendered === "true") return;
   let html = "";
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
@@ -84,12 +86,19 @@ function renderExperience() {
     `;
   }
   container.innerHTML = html;
+  container.dataset.rendered = "true";
 }
 
 function applyTranslations() {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    el.textContent = t(key);
+    const value = t(key);
+    if (el.children.length === 0) {
+      el.textContent = value;
+    } else {
+      const textNode = Array.from(el.childNodes).find((node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim());
+      if (textNode) textNode.textContent = value;
+    }
   });
 }
 
@@ -186,6 +195,8 @@ function renderPortfolio() {
   if (!container || !translations.portfolio) return;
 
   const projects = translations.portfolio.projects;
+  // Preserve selected static projects when scripts are disabled or fail.
+  if (container.dataset.rendered === "true") return;
   let html = "";
   for (let i = projects.length - 1; i >= 0; i--) {
     const project = projects[i];
@@ -227,6 +238,7 @@ function renderPortfolio() {
     `;
   }
   container.innerHTML = html;
+  container.dataset.rendered = "true";
 }
 
 renderExperience();
@@ -249,16 +261,3 @@ function closeImageModal() {
     modal.classList.remove("show");
   }
 }
-
-// Visitor Counter Logic
-document.addEventListener("DOMContentLoaded", () => {
-  const visitedAt = localStorage.getItem("portfolio_visited_at");
-  const now = new Date().getTime();
-  const hours24 = 24 * 60 * 60 * 1000;
-
-  if (!visitedAt || now - parseInt(visitedAt) > hours24) {
-    fetch("https://api.counterapi.dev/v2/marifyahya/marifyahya-portofolio/up")
-      .then(() => localStorage.setItem("portfolio_visited_at", now.toString()))
-      .catch((err) => console.error("Error updating visitor counter:", err));
-  }
-});
