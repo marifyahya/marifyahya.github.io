@@ -52,7 +52,7 @@ function renderExperience() {
 
   const jobs = translations.experience.jobs;
   // Preserve the HTML-rendered experience as the no-JavaScript fallback.
-  if (container.dataset.rendered === "true") return;
+  if (container.dataset.renderedLang === curLang) return;
   let html = "";
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
@@ -86,7 +86,7 @@ function renderExperience() {
     `;
   }
   container.innerHTML = html;
-  container.dataset.rendered = "true";
+  container.dataset.renderedLang = curLang;
 }
 
 function applyTranslations() {
@@ -196,7 +196,7 @@ function renderPortfolio() {
 
   const projects = translations.portfolio.projects;
   // Preserve selected static projects when scripts are disabled or fail.
-  if (container.dataset.rendered === "true") return;
+  if (container.dataset.renderedLang === curLang) return;
   let html = "";
   for (let i = projects.length - 1; i >= 0; i--) {
     const project = projects[i];
@@ -238,7 +238,7 @@ function renderPortfolio() {
     `;
   }
   container.innerHTML = html;
-  container.dataset.rendered = "true";
+  container.dataset.renderedLang = curLang;
 }
 
 renderExperience();
