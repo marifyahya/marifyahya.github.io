@@ -106,3 +106,14 @@ function renderCV() {
 
 applyTranslations();
 renderCV();
+
+const printButton = document.getElementById("cv-print");
+if (lang === "id") printButton.textContent = "Cetak / Simpan sebagai PDF";
+
+const printCV = () => window.print();
+printButton.addEventListener("click", printCV);
+
+window.addEventListener("pageshow", () => {
+  // Give the browser time to display the rendered CV before opening print.
+  window.setTimeout(printCV, 500);
+}, { once: true });
