@@ -28,8 +28,8 @@ const translations = {
   about: {
     title: { en: "About Me", id: "Tentang Saya" },
     text: {
-      en: "Back-End Developer with 5+ years of experience building Laravel services for HR and payroll, healthcare, e-commerce, ERP, and field operations. I design REST APIs, microservices, payment integrations, background jobs, and database workflows, and work across requirements, testing, documentation, and production releases. My work has automated daily sales reporting, supported payroll calculations and employee self-service, and delivered order, finance, inventory, and reporting systems. Project records do not include traffic or latency measurements, so impact is described by delivered capability.",
-      id: "Back-End Developer dengan pengalaman lebih dari 5 tahun membangun layanan Laravel untuk HR dan penggajian, kesehatan, e-commerce, ERP, dan operasional lapangan. Saya merancang REST API, microservices, integrasi pembayaran, background job, serta alur database, dan terlibat dari kebutuhan hingga pengujian, dokumentasi, dan rilis produksi. Pekerjaan saya mengotomatisasi laporan penjualan harian, mendukung perhitungan gaji dan layanan mandiri karyawan, serta menghadirkan sistem order, keuangan, inventaris, dan pelaporan. Data proyek belum mencatat trafik atau latensi, jadi dampak dijelaskan melalui kemampuan yang dikirimkan.",
+      en: "Back-End Developer with 5+ years of experience building Laravel services for HR and payroll, healthcare, e-commerce, ERP, and field operations. I design REST APIs, microservices, payment integrations, background jobs, and database workflows, and work across requirements, testing, documentation, and production releases. My work has automated daily sales reporting, supported payroll calculations and employee self-service, and delivered order, finance, inventory, and reporting systems.",
+      id: "Back-End Developer dengan pengalaman lebih dari 5 tahun membangun layanan Laravel untuk HR dan penggajian, kesehatan, e-commerce, ERP, dan operasional lapangan. Saya merancang REST API, microservices, integrasi pembayaran, background job, serta alur database, dan terlibat dari kebutuhan hingga pengujian, dokumentasi, dan rilis produksi. Pekerjaan saya mengotomatisasi laporan penjualan harian, mendukung perhitungan gaji dan layanan mandiri karyawan, serta menghadirkan sistem order, keuangan, inventaris, dan pelaporan.",
     },
     seePortfolio: { en: "See My Portfolio", id: "Lihat Portofolio Saya" },
   },
@@ -55,6 +55,8 @@ const translations = {
       "Jira",
       "Scrum",
       "PHPUnit",
+      "OOP",
+      "MVC",
     ],
   },
   experience: {
@@ -62,7 +64,7 @@ const translations = {
     summaryTitle: { en: "Summary", id: "Ringkasan" },
     jobs: [
       {
-        title: { en: "Back End Developer", id: "Back End Developer" },
+        title: { en: "Back-End Developer", id: "Back-End Developer" },
         company: "PT RAKSASA KINERJA DIGITAL INDONESIA",
         location: "Bandung",
         period: { en: "June 2022 – Present", id: "Juni 2022 – Sekarang" },
@@ -108,8 +110,8 @@ const translations = {
       },
       {
         title: {
-          en: "Freelance Back End Developer",
-          id: "Freelance Back End Developer",
+          en: "Freelance Back-End Developer",
+          id: "Freelance Back-End Developer",
         },
         company: "AELITE",
         location: "Cirebon",

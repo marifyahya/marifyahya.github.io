@@ -83,7 +83,7 @@ function renderCV() {
     },
     {
       title: "Architecture & Methodology",
-      items: ["Microservices", "RESTful API", "Swagger", "Scrum"],
+      items: ["Microservices", "RESTful API", "Swagger", "Scrum", "OOP", "MVC"],
     },
   ];
 
